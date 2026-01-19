@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel Sterowania</title>
+    <link rel="shortcut icon" href="https://i.postimg.cc/k4ywpSnB/sterowanie.png" type="image/x-icon">
+    <style>
+            body {
+                font-family: Arial, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .container {
+                text-align: center;
+            }
+
+            #camera-feed {
+                width: 100%;
+                max-width: 640px;
+                height: auto;
+                border-radius: 12px;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img id="camera-feed" src="{{ url_for('video_feed') }}" alt="Camera Feed" />
+    </div>
+</body>
+</html>
